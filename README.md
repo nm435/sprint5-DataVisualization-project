@@ -7,7 +7,11 @@ Reporting Period: Latest available data
 
 Key Insight
 
-We have created a total of 500 apps from 2018 to 2024 which have generated almost 8,000 reviews. Unfortunately we have been creating fewer and fewer apps with 2024 being the lowest level of 50, which is almost half of 2018's 99 apps created. Our average ratings have decreased from 2018's 4.33 to 2024's 4.2. Our reviews have increased exponentially from 12 in 2018 to 3,804 in 2024
+We have created a total of 500 apps from 2018 to 2024 which have generated almost 8,000 reviews. Unfortunately we have been creating fewer and fewer apps with 2024 being the lowest level of 50, which is almost half of 2018's 99 apps created. Our average ratings have decreased from 2018's 4.33 to 2024's 4.2. Our reviews have increased exponentially from 12 in 2018 to 3,804 in 2024. 
+
+The 4.19 total average in the Average Reviews per App table is based on all 500 apps
+
+In the reviews table, there appears to be 8000 items if we order the table by Review ID but when I highlight the column, there appears to be only 7980 rows.
 
 Business Impact
 
