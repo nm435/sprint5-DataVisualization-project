@@ -15,8 +15,8 @@ In the reviews table, there appears to be 8000 items if we order the table by Re
 
 Business Impact
 
-The increase in reviews implies an increase in users of the app while producing fewer apps. This is a good trend and implies revenue growth.
+The increase in reviews, a great trend, implies an increase engagement for the Shopify App Store but we need further information to understand its impact on revenue growth.
 
 Recommendation
 
-Because the number of reviews have increased as we have produced fewer apps, we can assumed that our user growth has grown and it is not due to creating new apps.Our focus should be on improving our apps rather than making new ones. We focus on improving BrillantPilot Pro, BrillantReview Pro and Superpilot Studio as these are the apps with the most ratings but don't have the highest average rating. I have limited our average ratings table to apps who's ratings are less than 5 as a rating of 5 could imply an app is too young.
+I recommend we focus on improving BrillantPilot Pro as it's the apps have the most ratings, and ergo the most engagement, but has below average ratings of 4.02 vs 4.19. I have limited our average ratings table to apps who's ratings are less than 5 as a rating of 5 could imply an app is too young.
