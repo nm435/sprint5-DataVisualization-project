@@ -11,7 +11,7 @@ We have created a total of 500 apps from 2018 to 2024 which have generated almos
 
 The 4.19 total average in the Average Reviews per App table is based on all 500 apps
 
-In the reviews table, there appears to be 8000 items if we order the table by Review ID but when I highlight the column, there appears to be only 7980 rows.
+There are exactly 7,980 reviews.
 
 Business Impact
 
@@ -19,4 +19,4 @@ The increase in reviews, a great trend, implies an increase engagement for the S
 
 Recommendation
 
-I recommend we focus on improving BrillantPilot Pro as it's the apps have the most ratings of 244, and ergo the most engagement, but has below average ratings of 4.02 vs 4.19.
+I recommend we focus on improving BrillantPilot Pro as it's the apps that has the most ratings (244 in total), and ergo the most engagement, but has below average ratings of 4.02 vs 4.19.
