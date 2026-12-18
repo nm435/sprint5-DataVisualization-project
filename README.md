@@ -19,4 +19,4 @@ The increase in reviews, a great trend, implies an increase engagement for the S
 
 Recommendation
 
-I recommend we focus on improving BrillantPilot Pro as it's the apps have the most ratings, and ergo the most engagement, but has below average ratings of 4.02 vs 4.19. I have limited our average ratings table to apps who's ratings are less than 5 as a rating of 5 could imply an app is too young.
+I recommend we focus on improving BrillantPilot Pro as it's the apps have the most ratings of 244, and ergo the most engagement, but has below average ratings of 4.02 vs 4.19.
